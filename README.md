@@ -1,8 +1,8 @@
 # Upgrade Weapons Anywhere · 随时强化武器
 
-Press F4 while exploring to open weapon upgrades. Select a weapon, accessory or medicine on its upgrade screen and press F4 to receive the materials and Dust still needed for its current level cap.
+Press F4 or your controller shortcut while exploring to open weapon upgrades. On the corresponding upgrade screen, select a weapon, accessory or medicine and press the shortcut to top up missing materials and Dust up to the current level cap. You choose how far to upgrade and confirm in game.
 
-自由探索时按 F4 打开武器强化页。在对应页面选中武器、饰品或药品，再按 F4 补齐升到当前等级上限所缺的材料和意识尘埃。
+自由探索时按 F4 或自设的手柄快捷键打开武器强化页。在对应页面选中武器、饰品或药品，按快捷键补齐升到当前上限所缺的材料和意识尘埃。升到几级由你在游戏里选择并确认。
 
 [**Download · 下载主文件**](https://www.nexusmods.com/phantombladezero/mods/2215?tab=files)　·　[Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2215)　·　Phantom Blade Zero · 影之刃零
 
@@ -83,7 +83,21 @@ Press **F9** and choose **Upgrade Weapons Anywhere**. The menu and messages supp
 
 **Dust amount**  Choose how much extra Dust to claim, from 1 to 999,999. The default is 10,000. This setting is independent of F4.
 **Claim Dust**  Check the new balance and confirm.
-**Upgrade hotkey**  Press a free keyboard key and save. The new key replaces F4 for opening upgrades and supplying resources. Choose None to disable it.
+**Upgrade hotkey**  F4 is the default keyboard shortcut. Press a free key and save to change it. Choosing None here disables only the keyboard shortcut.
+
+**Controller shortcut**
+
+Open **F9 → Upgrade Weapons Anywhere → Controller shortcut**. Select the row to start recording. The default is **None**. Your keyboard shortcut stays active.
+
+**Two buttons (recommended)** — Press two different buttons **one after the other within 1.5 seconds**. For example, click the left stick, then the right stick (Xbox LS then RS, PlayStation L3 then R3). Click each stick straight down without tilting it.
+
+**Single button** — Press one button and wait 1.5 seconds without pressing another.
+
+**Save** — Check the binding, save and release the buttons. To turn off just the controller shortcut, choose **None** and save.
+
+**In game** — Press both buttons **together** to open weapon upgrades. Release both, select a weapon and press the combo again to top up. For a single button, press it once at each step. On the accessory or medicine upgrade screen, select the item and use the same shortcut. Confirm upgrades with the game's own controls.
+
+If a single button is already assigned to a game action, the mod may ignore it. The game still receives individual button presses. If another action triggers, try a different combo.
 
 Confirming an upgrade spends the usual resources. This mod grants no weapons, Soul Tempering materials or special tokens and leaves story unlocks unchanged.
 
@@ -100,7 +114,21 @@ Confirming an upgrade spends the usual resources. This mod grants no weapons, So
 
 **自定尘埃数量**　拖动滑条或用方向键微调，每次可额外领取 1 至 999,999，默认 10,000。此设置不影响强化补料的计算。
 **领取意识尘埃**　核对领取后的余额，确认即可到账。
-**强化快捷键**　选中后按想使用的键盘单键并保存。打开强化页和补料会一起改为新键。选择 None 可关闭快捷键。若与游戏或其他 MOD 冲突，请换用空闲键。
+**强化快捷键**　键盘默认使用 F4。选中后按一个空闲键并保存即可改键。这里选 None 只关闭键盘快捷键。
+
+**手柄强化快捷键**
+
+按 **F9 → 随时强化武器 → 手柄强化快捷键**，选中这一项开始录入。默认 **None（未绑定）**，设置手柄后键盘快捷键仍可使用。
+
+**双键组合（推荐）**　**1.5 秒内依次按下两个不同的按钮**。例如先按下左摇杆，再按下右摇杆（Xbox 为 LS、RS，PlayStation 为 L3、R3）。摇杆要垂直按下，推向一侧无效。
+
+**单键**　只按一个按钮，等待 1.5 秒，期间不要按其他按钮。
+
+**保存**　确认显示的按键正确，保存并松开。要单独关闭手柄快捷键，选 **None** 并保存。
+
+**游戏中使用**　**同时按下双键**打开武器强化页。松开两个按钮，选中武器，再同时按一次补料。绑定单键时，每一步按一次即可。饰品打磨和药品升级解锁后，进入对应页面选中物品，用同一个快捷键补料。最后用原版按钮确认升级。
+
+如果单键已被游戏占用，MOD 可能会忽略它。游戏仍会响应组合中的单个按钮，若触发了其他动作，请换一组按键。
 
 确认强化时照常消耗材料和意识尘埃。不会发放武器、铸魂材料或特殊令牌，也不改变剧情解锁条件。
 
@@ -110,11 +138,15 @@ Confirming an upgrade spends the usual resources. This mod grants no weapons, So
 
 **Menu works but the mod is missing?** Check for a second nested ProjectPBZ folder. Look for `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZArsenal/main.js`. If disabled under Load at next start, enable it and restart. If marked Failed, open Support.
 
+**Controller shortcut missing?** Update this mod and Mods Menu from their Main files, restart the game and check F9 again.
+
 F4 does nothing? Wait until you can explore freely and check Upgrade hotkey. Combat, dialogue, cutscenes and story loadouts may block access. Disable other mods that supply the same materials.
 
 **设置里没有 Mods Menu？** 检查游戏文件夹里有没有 `platform/steam/hid.dll` 和 `ProjectPBZ/Content/JavaScript/PBZModsMenu/bootstrap.js`。若同名文件已被占用，查看[前置排查说明](https://www.nexusmods.com/phantombladezero/mods/149)。
 
 **能打开菜单，却找不到本体？** 检查有没有多套一层 ProjectPBZ。脚本应在 `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZArsenal/main.js`。在 Load at next start 里启用被停用的项目并重启。显示 Failed 时查看 Support。
+
+**找不到「手柄强化快捷键」？**　从本体和 Mods Menu 的 Main files 下载最新版，更新后重启游戏，再按 F9 查看。
 
 F4 没反应？等角色恢复自由行动，检查「强化快捷键」是否改过或设成 None。战斗、对话、过场和剧情强制装备期间可能暂时不可用。停用其他同类补料 MOD。
 
